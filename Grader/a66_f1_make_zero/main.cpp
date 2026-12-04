@@ -23,7 +23,7 @@ int main(){
     if(x == 0) std::cout << 0;
     else{
         int ans = 25;
-        op(x, 0, ans, found, 25); // max step is log base 2 of 16777216 which is 24
+        op(x, 0, ans, found, 25); // max step is (log base 2 of 16777216) + 1 which is 25
         std::cout << ans;
     }
 }
