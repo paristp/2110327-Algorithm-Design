@@ -26,7 +26,7 @@ void gen(std::vector<int> &sol, int count, int limit, int goal){
 
 int main(){
     int a,b;
-    cin >> a >> b;
+    std::cin >> a >> b;
     std::vector<int> sol;
     gen(sol, 0, b, a);
 }
