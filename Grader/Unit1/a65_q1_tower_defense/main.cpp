@@ -7,6 +7,7 @@ using namespace std;
 void calc(std::vector<int> &tower, std::unordered_map<int,int> &monster, std::vector<bool> &used, int total_shot, int total_health, int limit, int n, int w, int &ans){
     int remaining = limit - total_shot;
     if(total_health - remaining >= ans) return;
+
     ans = std::min(ans, total_health);   
     if(total_shot < limit){
         for(auto x : tower){
