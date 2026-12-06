@@ -26,7 +26,7 @@ int main(){
 
     for(long long i = 0; i < q; i++){
         std::cin >> idx;
-        auto it_ans = std::prev(std::upper_bound(v.begin(), v.end(), std::pair(idx, highest + 1)));
+        auto it_ans = std::prev(std::upper_bound(v.begin(), v.end(), std::pair(idx, highest)));
         std::cout << it_ans->second << "\n";
     }
 }
