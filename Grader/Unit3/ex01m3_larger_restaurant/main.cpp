@@ -16,7 +16,6 @@ long long started(std::vector<int> &v, long long x){
 void calc(std::vector<int> &v, long long goal){
     if(v.size() == 1) { std::cout << v[0] * (goal - 1) << '\n' ; return; }
     if(goal <= v.size()){ std::cout << "0" << '\n'; return;}
-    goal--;
     long long high = goal * v[0];
     long long low = 0;
 
@@ -24,7 +23,7 @@ void calc(std::vector<int> &v, long long goal){
         long long mid = (high + low) / 2;
         long long done = started(v, mid);
 
-        if(done > goal) high = mid;
+        if(done >= goal) high = mid;
         else low = mid + 1;
     }
 
